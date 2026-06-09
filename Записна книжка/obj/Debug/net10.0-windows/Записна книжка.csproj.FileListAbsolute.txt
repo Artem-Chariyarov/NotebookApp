@@ -1,0 +1,17 @@
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\bin\Debug\net10.0-windows\Записна книжка.exe
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\bin\Debug\net10.0-windows\Записна книжка.deps.json
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\bin\Debug\net10.0-windows\Записна книжка.runtimeconfig.json
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\bin\Debug\net10.0-windows\Записна книжка.dll
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\bin\Debug\net10.0-windows\Записна книжка.pdb
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\Записна книжка.csproj.GenerateResource.cache
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\Записна книжка.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\Записна книжка.AssemblyInfoInputs.cache
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\Записна книжка.AssemblyInfo.cs
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\Записна книжка.csproj.CoreCompileInputs.cache
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\Записна книжка.dll
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\refint\Записна книжка.dll
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\Записна книжка.pdb
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\Записна книжка.genruntimeconfig.cache
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\ref\Записна книжка.dll
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\Записна_книжка.MainForm.resources
+C:\Users\alex3\OneDrive\Desktop\ПЗ4\Записна книжка\Записна книжка\obj\Debug\net10.0-windows\Записна книжка.sourcelink.json
